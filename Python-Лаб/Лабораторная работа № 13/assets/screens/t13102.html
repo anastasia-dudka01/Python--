@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#1e1e1e; font-family:Consolas,"Courier New",monospace; font-size:14px; color:#e8e8e8; }
+  .bar{display:flex;gap:8px;padding:8px 14px;background:#2d2d2d;border-bottom:1px solid #3c3c3c;}
+  .dot{width:12px;height:12px;border-radius:50%;}
+  .title{margin-left:10px;color:#9d9d9d;font-size:13px;}
+  .term{padding:10px 16px;line-height:1.32;white-space:pre-wrap;word-break:break-word;}
+  .cmd{color:#8abbff;} .ok{color:#4ec94e;} .accent{color:#ffb86c;} .dim{color:#9d9d9d;} .err{color:#ff6b6b;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span>
+  <span class="title">python -m pytest tests -v — результаты тестов</span>
+</div>
+<div class="term">
+<span class="dim">PS C:\...\lab13&gt;</span> <span class="cmd">python -m pytest tests -v</span>
+
+tests/test_lab13.py::test_add_and_get_car <span class="ok">PASSED</span>
+tests/test_lab13.py::test_add_requires_brand_model <span class="ok">PASSED</span>
+tests/test_lab13.py::test_repository_list_all <span class="ok">PASSED</span>
+tests/test_lab13.py::test_cache_hit_on_second_read <span class="ok">PASSED</span>
+tests/test_lab13.py::test_cache_invalidation_on_update <span class="ok">PASSED</span>
+tests/test_lab13.py::test_delete_car <span class="ok">PASSED</span>
+tests/test_lab13.py::test_find_by_condition <span class="ok">PASSED</span>
+tests/test_lab13.py::test_array_search <span class="ok">PASSED</span>
+tests/test_lab13.py::test_nested_field_query <span class="ok">PASSED</span>
+tests/test_lab13.py::test_aggregation_brand_statistics <span class="ok">PASSED</span>
+tests/test_lab13.py::test_aggregation_unwind_defects <span class="ok">PASSED</span>
+tests/test_lab13.py::test_indexes_created <span class="ok">PASSED</span>
+tests/test_lab13.py::test_redis_string_set_get <span class="ok">PASSED</span>
+tests/test_lab13.py::test_redis_hash <span class="ok">PASSED</span>
+tests/test_lab13.py::test_redis_list_recent_clients <span class="ok">PASSED</span>
+tests/test_lab13.py::test_redis_set_active_cars <span class="ok">PASSED</span>
+tests/test_lab13.py::test_redis_zset_rating <span class="ok">PASSED</span>
+tests/test_lab13.py::test_redis_incr_counter <span class="ok">PASSED</span>
+tests/test_lab13.py::test_cache_ttl_expiry <span class="ok">PASSED</span>
+tests/test_lab13.py::test_clear_cache <span class="ok">PASSED</span>
+tests/test_lab13.py::test_benchmark_returns_stats <span class="ok">PASSED</span>
+tests/test_lab13.py::test_ttl_expiry_demonstrated <span class="ok">PASSED</span>
+<span class="ok">==================== 22 passed in 0.05s ====================</span>
+<span class="dim"># 22 теста: CRUD MongoDB, поиск, агрегация, индексы, Redis, Cache-Aside, TTL, benchmark</span>
+</div>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#1e1e1e; font-family:Consolas,"Courier New",monospace; font-size:13px; color:#e8e8e8; }
+  .bar{display:flex;gap:8px;padding:7px 14px;background:#2d2d2d;border-bottom:1px solid #3c3c3c;}
+  .dot{width:11px;height:11px;border-radius:50%;}
+  .title{margin-left:10px;color:#9d9d9d;font-size:12px;}
+  .term{padding:10px 16px;line-height:1.35;white-space:pre-wrap;word-break:break-word;}
+  .cmd{color:#8abbff;} .ok{color:#4ec94e;} .accent{color:#ffb86c;} .dim{color:#9d9d9d;} .err{color:#ff6b6b;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span>
+  <span class="title">python -m pytest tests -v — результаты тестов</span>
+</div>
+<div class="term">
+<span class="dim">PS C:\...\lab14&gt;</span> <span class="cmd">python -m pytest tests -v</span>
+
+tests/test_car_api.py::test_root <span class="ok">PASSED</span>
+tests/test_car_api.py::test_create_car <span class="ok">PASSED</span>
+tests/test_car_api.py::test_get_car_by_id <span class="ok">PASSED</span>
+tests/test_car_api.py::test_get_car_not_found <span class="ok">PASSED</span>
+tests/test_car_api.py::test_list_cars_empty_filters <span class="ok">PASSED</span>
+tests/test_car_api.py::test_filter_by_brand <span class="ok">PASSED</span>
+tests/test_car_api.py::test_filter_by_status <span class="ok">PASSED</span>
+tests/test_car_api.py::test_pagination <span class="ok">PASSED</span>
+tests/test_car_api.py::test_sort_by_year_desc <span class="ok">PASSED</span>
+tests/test_car_api.py::test_update_car <span class="ok">PASSED</span>
+tests/test_car_api.py::test_update_car_full <span class="ok">PASSED</span>
+tests/test_car_api.py::test_delete_car <span class="ok">PASSED</span>
+tests/test_car_api.py::test_validation_error <span class="ok">PASSED</span>
+tests/test_car_api.py::test_cars_by_status_statistics <span class="ok">PASSED</span>
+tests/test_car_api.py::test_openapi_docs <span class="ok">PASSED</span>
+<span class="ok">==================== 15 passed in 1.25s ====================</span>
+<span class="dim"># 15 тестов: CRUD, ошибки 404/422, пагинация, фильтрация, сортировка, OpenAPI</span>
+</div>
+</body>
+</html>

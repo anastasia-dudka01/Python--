@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#1e1e1e; font-family:Consolas,"Courier New",monospace; font-size:14px; color:#e8e8e8; }
+  .bar{display:flex;gap:8px;padding:8px 14px;background:#2d2d2d;border-bottom:1px solid #3c3c3c;}
+  .dot{width:12px;height:12px;border-radius:50%;}
+  .title{margin-left:10px;color:#9d9d9d;font-size:13px;}
+  .term{padding:12px 18px;line-height:1.38;white-space:pre-wrap;word-break:break-word;}
+  .cmd{color:#8abbff;} .ok{color:#4ec94e;} .accent{color:#ffb86c;} .dim{color:#9d9d9d;} .err{color:#ff6b6b;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span>
+  <span class="title">python main.py — фитнес-клуб (SQLAlchemy ORM)</span>
+</div>
+<div class="term">
+<span class="dim">PS C:\...\lab12&gt;</span> <span class="cmd">python main.py</span>
+<span class="accent">=== ФИТНЕС-КЛУБ: работа с БД через SQLAlchemy ORM ===</span>
+-- Регистрация клиентов --
+  Добавлены: <span class="cmd">Иванов Иван, Петров Пётр, Сидорова Анна</span>
+-- Добавление тренеров --
+  Тренеры: <span class="cmd">Кузнецов Алексей (фитнес), Смирнова Мария (пилатес)</span>
+-- Запись клиентов на тренировки --
+  Training(1, client=1, trainer=1, date=2026-01-10)
+-- Попытка повторной записи клиента на тот же день --
+  <span class="err">Ошибка: Клиент 1 уже записан на тренировку 2026-01-10</span>
+-- Связи: тренировки клиента --
+  2026-01-10 силовая у тренера Кузнецов Алексей
+-- Фильтрация/сортировка --
+  [2026-01-10] Иванов Иван -&gt; Кузнецов Алексей: силовая
+  [2026-01-11] Петров Пётр -&gt; Кузнецов Алексей: кардио
+  [2026-01-12] Сидорова Анна -&gt; Смирнова Мария: пилатес
+-- Статистика --
+  Всего тренировок: 3
+  Тренировки по тренерам: {Кузнецов Алексей: 2, Смирнова Мария: 1}
+  Самый загруженный тренер: Кузнецов Алексей
+  Средняя длительность: 52 мин
+-- Транзакция: изменение специализации тренера --
+  <span class="ok">Новая специализация Кузнецов Алексей: функциональный тренинг</span>
+</div>
+</body>
+</html>

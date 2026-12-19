@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#1e1e1e; font-family:Consolas,"Courier New",monospace; font-size:12px; color:#e8e8e8; }
+  .bar{display:flex;gap:8px;padding:7px 14px;background:#2d2d2d;border-bottom:1px solid #3c3c3c;}
+  .dot{width:11px;height:11px;border-radius:50%;}
+  .title{margin-left:10px;color:#9d9d9d;font-size:12px;}
+  .term{padding:10px 16px;line-height:1.3;white-space:pre-wrap;word-break:break-word;}
+  .cmd{color:#8abbff;} .ok{color:#4ec94e;} .accent{color:#ffb86c;} .dim{color:#9d9d9d;} .err{color:#ff6b6b;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span>
+  <span class="title">python demo_api.py — REST API на FastAPI (автосервис)</span>
+</div>
+<div class="term">
+<span class="dim">PS C:\...\lab14&gt;</span> <span class="cmd">python demo_api.py</span>
+<span class="accent">=== АВТОСЕРВИС: REST API на FastAPI (вариант 7) ===</span>
+-- Создание автомобилей (POST /cars) --
+  <span class="ok">201</span> -&gt; id=1 Toyota Camry
+  <span class="ok">201</span> -&gt; id=2 Kia Rio
+  <span class="ok">201</span> -&gt; id=3 Lada Vesta
+  <span class="ok">201</span> -&gt; id=4 Toyota Corolla
+-- Получение автомобиля (GET /cars/{id}) --
+  <span class="ok">200</span> -&gt; Toyota Camry, год 2020, статус: в ремонте
+-- Ошибка: отсутствующий id (GET /cars/9999) --
+  <span class="err">404</span> -&gt; Автомобиль не найден
+-- Список с пагинацией (GET /cars?skip=0&amp;limit=2) --
+  <span class="ok">200</span> -&gt; возвращено 2 авто
+-- Фильтрация по марке (GET /cars?brand=Toyota) --
+  <span class="ok">200</span> -&gt; 2 авто Toyota
+-- Сортировка по году убыванию (GET /cars?sort=year&amp;desc=true) --
+  <span class="ok">200</span> -&gt; годы: [2021, 2020, 2019, 2018]
+-- Обновление статуса (PATCH /cars/{id}) --
+  <span class="ok">200</span> -&gt; статус: готов к выдаче
+-- Статистика по статусу (GET /cars/status/в ремонте) --
+  <span class="ok">200</span> -&gt; в ремонте: 1
+-- Удаление автомобиля (DELETE /cars/{id}) --
+  <span class="ok">204</span> -&gt; удалён (No Content)
+-- OpenAPI-документация (/openapi.json) --
+  <span class="ok">200</span> -&gt; endpoints: /, /cars, /cars/status/{status}, /cars/{car_id}
+</div>
+</body>
+</html>

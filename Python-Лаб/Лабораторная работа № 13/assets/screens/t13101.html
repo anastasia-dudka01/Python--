@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#1e1e1e; font-family:Consolas,"Courier New",monospace; font-size:12px; color:#e8e8e8; }
+  .bar{display:flex;gap:8px;padding:7px 14px;background:#2d2d2d;border-bottom:1px solid #3c3c3c;}
+  .dot{width:11px;height:11px;border-radius:50%;}
+  .title{margin-left:10px;color:#9d9d9d;font-size:12px;}
+  .term{padding:10px 16px;line-height:1.28;white-space:pre-wrap;word-break:break-word;}
+  .cmd{color:#8abbff;} .ok{color:#4ec94e;} .accent{color:#ffb86c;} .dim{color:#9d9d9d;} .err{color:#ff6b6b;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span>
+  <span class="title">python main.py — автосервис (MongoDB + Redis)</span>
+</div>
+<div class="term">
+<span class="dim">PS C:\...\lab13&gt;</span> <span class="cmd">python main.py</span>
+<span class="accent">=== АВТОСЕРВИС: MongoDB + Redis (вариант 7) ===</span>
+-- Добавление автомобилей (документы MongoDB) --
+  Всего автомобилей в БД: 4;   Индексы: [brand_1, owner_1, year_1]
+-- Cache-Aside: первый запрос (cache miss -&gt; MongoDB -&gt; Redis) --
+  cache hit: <span class="err">False</span>; марка: Toyota Camry
+-- Повторный запрос (cache hit, из Redis) --
+  cache hit: <span class="ok">True</span>; марка: Toyota Camry
+-- Инвалидация кэша при изменении --
+  После UPDATE кэш удалён -&gt; cache hit: <span class="err">False</span>; статус: готов к выдаче
+-- Вложенные документы и поиск --
+  Toyota: [Camry, Corolla];   мощн. 181 л.с.: [Camry]
+  Неисправность "двигатель": Camry, Rio
+-- Агрегация: статистика по маркам --
+  Toyota: 2 шт, ср. цена 525000;  Lada: 1, 220000;  Kia: 1, 310000
+-- Агрегация с $unwind по неисправностям --
+  двигатель: 2;  тормоза: 2;  подвеска: 1;  кузов: 1
+-- Redis: структуры данных --
+  Обращения клиента Иванов: [car-1, car-4];  В ремонте (Set): 2
+  Рейтинг марок (ZSet): [Toyota, Kia];  Счётчик (INCR): 3
+-- Статус кэша --
+  {cache_keys: 7, hits: 1, misses: 2}
+-- Benchmark: сравнение MongoDB vs Redis --
+  Запросов: 50;  MongoDB: 0.010 мс;  Redis: 0.006 мс
+  <span class="ok">Ускорение: в 1.55 раз</span>
+-- Очистка кэша --
+  Кэш очищен: {cache_keys: 1, hits: 0, misses: 0}
+</div>
+</body>
+</html>
