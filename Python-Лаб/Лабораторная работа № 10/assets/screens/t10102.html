@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#1e1e1e; font-family:Consolas,"Courier New",monospace; font-size:15px; color:#e8e8e8; }
+  .bar{display:flex;gap:8px;padding:10px 14px;background:#2d2d2d;border-bottom:1px solid #3c3c3c;}
+  .dot{width:12px;height:12px;border-radius:50%;}
+  .title{margin-left:10px;color:#9d9d9d;font-size:13px;}
+  .term{padding:16px 20px;line-height:1.55;white-space:pre-wrap;word-break:break-word;}
+  .cmd{color:#8abbff;} .ok{color:#4ec94e;} .accent{color:#ffb86c;} .dim{color:#9d9d9d;} .err{color:#ff6b6b;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span>
+  <span class="title">HTTP-клиент — получение списка автомобилей</span>
+</div>
+<div class="term">
+<span class="dim">PS C:\...\lab10&gt;</span> <span class="cmd">python client.py</span>
+
+=========================
+       REST CLIENT
+=========================
+1. Получить список
+2. Получить объект
+3. Создать
+4. Изменить (PUT)
+5. Частично изменить (PATCH)
+6. Удалить
+7. Фильтрация
+8. Автомобили в ремонте
+0. Выход
+Выберите действие: <span class="cmd">1</span>
+200 <span class="cmd">{"items": [{"id": 1, "brand": "Lada", "model": "Vesta", "year": 2020, "owner": "Иванов", "mileage": 45000, "status": "в ремонте"}, {"id": 2, "brand": "Kia"</span>
+<span class="dim"># GET /cars -&gt; 200 OK, total 4</span>
+</div>
+</body>
+</html>

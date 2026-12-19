@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#87ceeb"/>
+  <rect y="140" width="400" height="120" fill="#4a4a4a"/>
+  <circle cx="110" cy="220" r="40" fill="#222"/><circle cx="110" cy="220" r="18" fill="#666"/>
+  <circle cx="300" cy="220" r="40" fill="#222"/><circle cx="300" cy="220" r="18" fill="#666"/>
+  <rect x="70" y="95" width="260" height="50" rx="10" fill="#c0392b"/>
+  <rect x="250" y="70" width="90" height="50" rx="8" fill="#e8e8e8"/>
+  <text x="200" y="30" font-family="Arial" font-size="18" fill="#111" text-anchor="middle">Автосервис: автомобиль №1</text>
+</svg>

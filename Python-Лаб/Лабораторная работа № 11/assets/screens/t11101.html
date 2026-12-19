@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#1e1e1e; font-family:Consolas,"Courier New",monospace; font-size:15px; color:#e8e8e8; }
+  .bar{display:flex;gap:8px;padding:10px 14px;background:#2d2d2d;border-bottom:1px solid #3c3c3c;}
+  .dot{width:12px;height:12px;border-radius:50%;}
+  .title{margin-left:10px;color:#9d9d9d;font-size:13px;}
+  .term{padding:16px 20px;line-height:1.5;white-space:pre-wrap;word-break:break-word;}
+  .cmd{color:#8abbff;} .ok{color:#4ec94e;} .accent{color:#ffb86c;} .dim{color:#9d9d9d;} .err{color:#ff6b6b;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span>
+  <span class="title">python main.py — реляционная БД (SQLite)</span>
+</div>
+<div class="term">
+<span class="dim">PS C:\...\lab11&gt;</span> <span class="cmd">python main.py</span>
+
+<span class="accent">=== 1. Реляционная БД (SQLite) ===</span>
+Всего автомобилей в БД: 10
+  <span class="cmd">[1] Lada Vesta | 2020 | 45000 км | в ремонте</span>
+  <span class="cmd">[2] Kia Rio | 2019 | 60000 км | готов</span>
+  [3] Toyota Camry | 2021 | 30000 км | в ремонте
+  [4] Lada Granta | 2018 | 75000 км | на обслуживании
+  [5] Hyundai Creta | 2022 | 12000 км | готов
+
+-- Автомобили в ремонте (JOIN clients) --
+  Lada Vesta (владелец: Иванов Иван) - в ремонте
+  Toyota Camry (владелец: Сидоров Алексей) - в ремонте
+
+-- Статистика (GROUP BY / AVG) --
+  Lada: 2 авто
+  Средний пробег: 51200 км
+
+-- Транзакция: создание заказа со списанием запчастей --
+  <span class="ok">Создан заказ #6 для автомобиля 3, статус: открыт</span>
+<span class="dim"># Таблицы: clients, cars, parts, repair_orders, order_parts</span>
+</div>
+</body>
+</html>

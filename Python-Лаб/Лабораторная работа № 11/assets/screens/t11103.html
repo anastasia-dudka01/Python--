@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#1e1e1e; font-family:Consolas,"Courier New",monospace; font-size:15px; color:#e8e8e8; }
+  .bar{display:flex;gap:8px;padding:10px 14px;background:#2d2d2d;border-bottom:1px solid #3c3c3c;}
+  .dot{width:12px;height:12px;border-radius:50%;}
+  .title{margin-left:10px;color:#9d9d9d;font-size:13px;}
+  .term{padding:16px 20px;line-height:1.55;white-space:pre-wrap;word-break:break-word;}
+  .cmd{color:#8abbff;} .ok{color:#4ec94e;} .accent{color:#ffb86c;} .dim{color:#9d9d9d;} .err{color:#ff6b6b;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span>
+  <span class="title">CDN (имитация) и результаты тестов</span>
+</div>
+<div class="term">
+<span class="accent">=== 3. CDN (локальная имитация раздачи статики) ===</span>
+  http://localhost:8001/static/images/image1.svg
+  http://localhost:8001/static/images/image2.json
+  http://localhost:8001/static/images/image3.json
+  Запуск CDN-сервера:  <span class="cmd">python cdn_server.py</span>  -&gt;  http://localhost:8001
+
+<span class="dim">PS C:\...\lab11&gt;</span> <span class="cmd">python -m pytest tests -q</span>
+<span class="ok">.........................                                        [100%]</span>
+<span class="ok">16 passed in 0.06s</span>
+<span class="dim"># 16 автоматических тестов: CRUD, JOIN, транзакция, Cache-Aside, Redis</span>
+</div>
+</body>
+</html>
