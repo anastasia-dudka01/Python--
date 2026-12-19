@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#1e1e1e; font-family:Consolas,"Courier New",monospace; font-size:15px; color:#e8e8e8; }
+  .bar{display:flex;gap:8px;padding:10px 14px;background:#2d2d2d;border-bottom:1px solid #3c3c3c;}
+  .dot{width:12px;height:12px;border-radius:50%;}
+  .title{margin-left:10px;color:#9d9d9d;font-size:13px;}
+  .term{padding:16px 20px;line-height:1.5;white-space:pre-wrap;word-break:break-word;}
+  .cmd{color:#8abbff;}
+  .ok{color:#4ec94e;}
+  .accent{color:#ffb86c;}
+  .dim{color:#9d9d9d;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span>
+  <span class="title">UDP-сервер статистики и UDP-клиент</span>
+</div>
+<div class="term">
+<span class="dim">PS C:\...\lab9&gt;</span> <span class="cmd">python udp_server.py</span>
+INFO 2026-12-19 11:47:02 UDP-сервер статистики запущен на 127.0.0.1:5001
+INFO 2026-12-19 11:47:08 Запрос от ('127.0.0.1', 50211)
+INFO 2026-12-19 11:47:08 Запрос от ('127.0.0.1', 50215)
+
+<span class="dim">PS C:\...\lab9&gt;</span> <span class="cmd">python udp_client.py</span>
+Статистика склада (UDP): {"total_items": 87, "low_stock": 12, "items_in_stock": 75}
+<span class="dim"># UDP: доставка не гарантируется, датаграммы</span>
+</div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#1e1e1e; font-family:Consolas,"Courier New",monospace; font-size:15px; color:#e8e8e8; }
+  .bar{display:flex;gap:8px;padding:10px 14px;background:#2d2d2d;border-bottom:1px solid #3c3c3c;}
+  .dot{width:12px;height:12px;border-radius:50%;}
+  .title{margin-left:10px;color:#9d9d9d;font-size:13px;}
+  .term{padding:16px 20px;line-height:1.5;white-space:pre-wrap;word-break:break-word;}
+  .cmd{color:#8abbff;}
+  .ok{color:#4ec94e;}
+  .accent{color:#ffb86c;}
+  .dim{color:#9d9d9d;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span>
+  <span class="title">python client.py — создание товара и проверка остатков</span>
+</div>
+<div class="term">
+Введите команду: <span class="cmd">3</span>
+Название: <span class="cmd">Фильтр масляный</span>
+Категория: <span class="cmd">расходники</span>
+Количество: <span class="cmd">120</span>
+Мин. остаток: <span class="cmd">50</span>
+Создано: <span class="cmd">{'id': 5, 'name': 'Фильтр масляный', 'category': 'расходники', 'quantity': 120, 'min_quantity': 50}</span>
+
+<span class="cmd">$ python client.py</span>
+Введите команду: <span class="cmd">6</span>
+id товара: <span class="cmd">3</span>
+Остатки: <span class="cmd">{'id': 3, 'name': 'Двигатель', 'quantity': 8, 'min_quantity': 10, 'status': 'низкий_остаток'}</span>
+<span class="dim"># check_stock: количество ниже минимального остатка</span>
+</div>
+</body>
+</html>

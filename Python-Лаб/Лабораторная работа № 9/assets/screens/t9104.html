@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#1e1e1e; font-family:Consolas,"Courier New",monospace; font-size:15px; color:#e8e8e8; }
+  .bar{display:flex;gap:8px;padding:10px 14px;background:#2d2d2d;border-bottom:1px solid #3c3c3c;}
+  .dot{width:12px;height:12px;border-radius:50%;}
+  .title{margin-left:10px;color:#9d9d9d;font-size:13px;}
+  .term{padding:16px 20px;line-height:1.5;white-space:pre-wrap;word-break:break-word;}
+  .cmd{color:#8abbff;}
+  .ok{color:#4ec94e;}
+  .accent{color:#ffb86c;}
+  .dim{color:#9d9d9d;}
+  .err{color:#ff6b6b;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span>
+  <span class="title">python client.py — обработка ошибок</span>
+</div>
+<div class="term">
+Введите команду: <span class="cmd">2</span>
+id товара: <span class="cmd">999</span>
+<span class="err">Товар с id 999 не найден</span>
+
+Введите команду: <span class="cmd">3</span>
+Название: <span class="cmd">X</span>
+Категория: <span class="cmd">к</span>
+Количество: <span class="cmd">-5</span>
+Мин. остаток: <span class="cmd">0</span>
+<span class="err">Количество не может быть отрицательным</span>
+
+Введите команду: <span class="cmd">zzz</span>
+Ошибка: <span class="err">Неверная команда</span>
+<span class="dim"># Обработка несуществующего id и некорректных данных (ValidationError)</span>
+</div>
+</body>
+</html>

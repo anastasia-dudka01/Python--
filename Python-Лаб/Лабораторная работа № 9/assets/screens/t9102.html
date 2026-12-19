@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#1e1e1e; font-family:Consolas,"Courier New",monospace; font-size:15px; color:#e8e8e8; }
+  .bar{display:flex;gap:8px;padding:10px 14px;background:#2d2d2d;border-bottom:1px solid #3c3c3c;}
+  .dot{width:12px;height:12px;border-radius:50%;}
+  .title{margin-left:10px;color:#9d9d9d;font-size:13px;}
+  .term{padding:16px 20px;line-height:1.5;white-space:pre-wrap;word-break:break-word;}
+  .cmd{color:#8abbff;}
+  .ok{color:#4ec94e;}
+  .accent{color:#ffb86c;}
+  .dim{color:#9d9d9d;}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span>
+  <span class="title">python client.py — список товаров склада</span>
+</div>
+<div class="term">
+<span class="dim">PS C:\...\lab9&gt;</span> <span class="cmd">python client.py</span>
+
+=== СКЛАД: TCP-клиент ===
+
+1. Получить список
+2. Получить объект
+3. Создать
+4. Изменить
+5. Удалить
+6. Проверка остатков
+0. Выход
+Введите команду: <span class="cmd">1</span>
+
+  [1] Болт | крепеж | 500 шт. (мин. 100)
+  [2] Гайка | крепеж | 200 шт. (мин. 100)
+  [3] Двигатель | запчасти | 8 шт. (мин. 10)
+  [4] Масло моторное | расходники | 40 шт. (мин. 20)
+</div>
+</body>
+</html>
